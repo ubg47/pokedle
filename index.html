@@ -1,52 +1,63 @@
+
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <!-- Google tag (gtag.js) -->
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-66GPY85PB5"></script>
-        <script>
-            if (document.location.hostname.search("pokedle.gg") !== -1) {
-                console.log("ANALYTICS IS TURNED ON");
+<head>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-66GPY85PB5"></script>
+    <script>
+        if (document.location.hostname.includes("pokedle.gg")) {
+            console.log("ANALYTICS IS TURNED ON");
 
-                window.dataLayer = window.dataLayer || [];
+            window.dataLayer = window.dataLayer || [];
 
-                function gtag() {
-                    dataLayer.push(arguments);
-                }
-
-                gtag('js', new Date());
-
-                gtag('config', 'G-66GPY85PB5');
+            function gtag() {
+                dataLayer.push(arguments);
             }
-        </script>
-        <link rel="icon" href="client/assets/logo/squirtle.png" />
-        <title>Pokedle - A Visual Pokemon Wordle Game!</title>
-        <meta charset="UTF-8" />
-        <meta
-            name="description"
-            content="A Secret POKéMON From Gen 1-3 Is Hiding! It's Your Job, As A POKéMON Trainer, To Guess It!"
-        />
-        <meta name="keywords" content="pokemon, pokedle, pokemon games" />
-        <meta name="author" content="Gabriel Haugbøl" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    </head>
 
-    <body>
-        <div id="app"></div>
-        <script type="module" src="client/main.js"></script>
-    </body>
+            gtag('js', new Date());
+            gtag('config', 'G-66GPY85PB5');
+        }
+    </script>
+
+    <!-- Vue.js Import Map -->
+    <script type="importmap">
+    {
+        "imports": {
+            "vue": "https://unpkg.com/vue@3/dist/vue.esm-browser.js"
+        }
+    }
+    </script>
+
+    <link rel="icon" href="client/assets/logo/squirtle.png">
+
+    <title>Pokedle - A Visual Pokemon Wordle Game!</title>
+
+    <meta charset="UTF-8">
+    <meta name="description" content="A Secret POKéMON From Gen 1-3 Is Hiding! It's Your Job, As A POKéMON Trainer, To Guess It!">
+    <meta name="keywords" content="pokemon, pokedle, pokemon games">
+    <meta name="author" content="Gabriel Haugbøl">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        @font-face {
+            font-family: pkmemerald;
+            src: url('./client/assets/fonts/pkmnem.ttf');
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow-x: hidden !important;
+            background-color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="app"></div>
+
+    <script type="module" src="client/main.js"></script>
+</body>
 </html>
-<style>
-    @font-face {
-        font-family: pkmemerald;
-        src: url('./client/assets/fonts/pkmnem.ttf');
-    }
-    html,
-    body {
-        margin: 0;
-        padding: 0;
-        width: 100%;
-        height: 100%;
-        overflow-x: hidden !important;
-        background-color: black;
-    }
-</style>
